@@ -1,0 +1,58 @@
+/* Self-hosted SIL OFL 1.1 open-source Latin fonts for RASTRA Web builds (~5.3 MB total).
+ * Large CJK fonts use sliced webfonts (ZeoSeven FontsAPI) + local() first.
+ * Proprietary/vendor font binaries (HarmonyOS Sans SC, vivo Sans) are NEVER bundled. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("./latin/Inter-VF.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ysabeau";
+  src: url("./latin/YsabeauSC-VF.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("./latin/Oswald-VF.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./latin/CormorantGaramond-VF.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("./latin/EBGaramond-VF.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-Light.ttf") format("truetype"); font-style: normal; font-weight: 300; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-Regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-Medium.ttf") format("truetype"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-SemiBold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-Bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-ExtraBold.ttf") format("truetype"); font-style: normal; font-weight: 800; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("./latin/BarlowCondensed-Black.ttf") format("truetype"); font-style: normal; font-weight: 900; font-display: swap; }
+
+@font-face { font-family: "Spectral"; src: url("./latin/Spectral-Light.ttf") format("truetype"); font-style: normal; font-weight: 300; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url("./latin/Spectral-Regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url("./latin/Spectral-Medium.ttf") format("truetype"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url("./latin/Spectral-SemiBold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url("./latin/Spectral-Bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Spectral"; src: url("./latin/Spectral-ExtraBold.ttf") format("truetype"); font-style: normal; font-weight: 800; font-display: swap; }
